@@ -1,0 +1,9 @@
+{
+  "type": "xwalk",
+  "libraryUrl": "https://main--freenet-xwalk--tausendp.aem.page/tools/sidekick/library.json",
+  "contentHostUrl": "author-p139012-e1407648.adobeaemcloud.com",
+  "aemSitePath": "/content/freenet-xwalk",
+  "aemAssetsFolderPath": "/content/dam/freenet-xwalk",
+  "aemSiteName": "freenet-xwalk",
+  "aemSiteTitle": "Freenet"
+}

@@ -1,5 +1,6 @@
 footer {
-  background-color: var(--light-color);
+  background-color: var(--dark-color);
+  color: #ccc;
   font-size: var(--body-font-size-xs);
 }
 
@@ -9,12 +10,141 @@ footer .footer > div {
   padding: 40px 24px 24px;
 }
 
+/* Global footer styles */
 footer .footer p {
   margin: 0;
+}
+
+footer .footer strong {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 12px;
+}
+
+footer .footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+footer .footer ul li {
+  margin-bottom: 6px;
+}
+
+footer .footer a:any-link {
+  color: #aab4c4;
+  text-decoration: none;
+  font-size: 13px;
+  transition: color 0.2s ease;
+}
+
+footer .footer a:hover {
+  color: var(--accent-color);
+  text-decoration: none;
+}
+
+footer .footer a.button:any-link {
+  color: #fff;
+  background-color: var(--accent-color);
+  font-size: 14px;
+}
+
+footer .footer a.button:hover {
+  color: #fff;
+  background-color: var(--accent-hover-color);
+}
+
+/* Section 1: Social media icons */
+footer .footer .section:nth-of-type(1) {
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgb(255 255 255 / 10%);
+}
+
+footer .footer .section:nth-of-type(1) img {
+  width: 32px;
+  height: 32px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+/* Section 2: Payment/trust badges */
+footer .footer .section:nth-of-type(2) {
+  padding: 24px 0;
+  border-bottom: 1px solid rgb(255 255 255 / 10%);
+}
+
+footer .footer .section:nth-of-type(2) img {
+  height: 28px;
+  width: auto;
+  margin: 4px 8px 4px 0;
+  vertical-align: middle;
+  opacity: 0.8;
+}
+
+footer .footer .section:nth-of-type(2) strong {
+  font-size: 12px;
+  margin-bottom: 8px;
+  color: #aab4c4;
+}
+
+/* Section 3: Service info (3-column) */
+footer .footer .section:nth-of-type(3) .default-content-wrapper {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  padding: 24px 0;
+  border-bottom: 1px solid rgb(255 255 255 / 10%);
+}
+
+/* Section 4: Link columns (6-column grid) */
+footer .footer .section:nth-of-type(4) .default-content-wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  padding: 24px 0;
+  border-bottom: 1px solid rgb(255 255 255 / 10%);
+}
+
+/* Section 5: Legal links + copyright */
+footer .footer .section:nth-of-type(5) {
+  padding-top: 24px;
+  text-align: center;
+}
+
+footer .footer .section:nth-of-type(5) p {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 8px;
+}
+
+footer .footer .section:nth-of-type(5) a:any-link {
+  color: #888;
+  font-size: 12px;
+}
+
+footer .footer .section:nth-of-type(5) a:hover {
+  color: var(--accent-color);
+}
+
+@media (width >= 600px) {
+  footer .footer .section:nth-of-type(3) .default-content-wrapper {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  footer .footer .section:nth-of-type(4) .default-content-wrapper {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 
 @media (width >= 900px) {
   footer .footer > div {
     padding: 40px 32px 24px;
+  }
+
+  footer .footer .section:nth-of-type(4) .default-content-wrapper {
+    grid-template-columns: repeat(6, 1fr);
+    gap: 32px;
   }
 }

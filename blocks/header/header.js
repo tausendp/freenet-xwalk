@@ -186,10 +186,20 @@ export default async function decorate(block) {
   while (fragment.firstElementChild) nav.append(fragment.firstElementChild);
 
   const classes = ['brand', 'sections', 'tools'];
-  classes.forEach((c, i) => {
-    const section = nav.children[i];
-    if (section) section.classList.add(`nav-${c}`);
-  });
+  const sections = [...nav.querySelectorAll(':scope > div.section')];
+  if (sections.length >= 3) {
+    classes.forEach((c, i) => {
+      if (sections[i]) sections[i].classList.add(`nav-${c}`);
+    });
+    if (sections[3]) {
+      sections[3].classList.add('nav-utility');
+    }
+  } else {
+    classes.forEach((c, i) => {
+      const section = nav.children[i];
+      if (section) section.classList.add(`nav-${c}`);
+    });
+  }
 
   const navBrand = nav.querySelector('.nav-brand');
   const brandLink = navBrand.querySelector('.button');
@@ -222,6 +232,15 @@ export default async function decorate(block) {
     if (search && search.textContent === '') {
       search.setAttribute('aria-label', 'Search');
     }
+  }
+
+  const navUtility = nav.querySelector('.nav-utility');
+  if (navUtility) {
+    navUtility.querySelectorAll('.button-container').forEach((bc) => {
+      bc.classList.remove('button-container');
+      const btn = bc.querySelector('.button');
+      if (btn) btn.classList.remove('button');
+    });
   }
 
   // hamburger for mobile

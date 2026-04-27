@@ -1,0 +1,39 @@
+{
+  "variantName": "cards-pricing",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-04-24T14:20:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://freenet.de",
+    "originPage": "freenet.de homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "compact",
+    "purpose": "pricing-cards",
+    "imagePattern": "noimg"
+  },
+  "contentPattern": {
+    "structure": "plan name + badge + price + features + CTA",
+    "buttonCount": 1,
+    "imageCount": 0
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "tariff or pricing plan comparisons",
+      "subscription tier displays",
+      "feature comparison cards"
+    ],
+    "notSuitableFor": [
+      "image-heavy card grids",
+      "blog article cards",
+      "team member cards"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-04-24T14:20:00.000Z"
+  }
+}

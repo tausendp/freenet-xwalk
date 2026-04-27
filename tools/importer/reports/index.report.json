@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://freenet.de",
+  "path": "index",
+  "timestamp": "2026-04-24T15:30:59.279Z",
+  "title": "freenet | Tarife in allen Netzen und günstige Handy-Angebote",
+  "template": "homepage",
+  "blocks": [
+    "hero-product",
+    "cards-pricing",
+    "carousel-product",
+    "hero-promo",
+    "cards-icon",
+    "columns-highlight"
+  ]
+}

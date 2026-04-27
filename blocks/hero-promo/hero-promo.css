@@ -1,0 +1,99 @@
+.hero-promo-container .hero-promo-wrapper {
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.hero-promo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0;
+}
+
+.hero-promo h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--dark-color);
+  margin-top: 0;
+  margin-bottom: 4px;
+}
+
+.hero-promo h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--dark-color);
+  margin-top: 0;
+}
+
+.hero-promo p {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--dark-color);
+}
+
+.hero-promo a.button:any-link {
+  background-color: var(--dark-color);
+  color: #fff;
+  border-radius: var(--button-border-radius);
+  font-weight: 600;
+}
+
+.hero-promo a.button:hover {
+  background-color: #1a2740;
+}
+
+.hero-promo > div:first-child {
+  width: 100%;
+}
+
+.hero-promo > div:first-child img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hero-promo > div:last-child {
+  order: -1;
+  padding: 40px 16px 24px;
+  max-width: 700px;
+}
+
+.hero-promo > div:last-child > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-promo > div:last-child > div h3 {
+  order: -1;
+}
+
+.hero-promo > div:last-child > div .button-container {
+  order: 10;
+  position: relative;
+  margin-top: 0;
+}
+
+@media (width >= 900px) {
+  .hero-promo-container .hero-promo-wrapper {
+    padding: 0 32px;
+  }
+
+  .hero-promo > div:last-child {
+    padding: 64px 16px 0;
+  }
+
+  .hero-promo > div:last-child > div .button-container {
+    margin-top: 24px;
+  }
+
+  .hero-promo h2 {
+    font-size: 40px;
+  }
+
+  .hero-promo p {
+    font-size: 20px;
+  }
+}

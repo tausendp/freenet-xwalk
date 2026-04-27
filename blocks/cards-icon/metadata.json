@@ -1,0 +1,39 @@
+{
+  "variantName": "cards-icon",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-04-24T14:20:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://freenet.de",
+    "originPage": "freenet.de homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "purpose": "category-navigation",
+    "imagePattern": "icon"
+  },
+  "contentPattern": {
+    "structure": "icon + label",
+    "buttonCount": 0,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "category navigation cards",
+      "icon-based feature lists",
+      "service type selectors"
+    ],
+    "notSuitableFor": [
+      "image-heavy content grids",
+      "pricing comparisons",
+      "article cards with descriptions"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-04-24T14:20:00.000Z"
+  }
+}

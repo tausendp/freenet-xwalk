@@ -1,0 +1,69 @@
+.columns-highlight > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.columns-highlight > div > div:first-child {
+  order: 1;
+}
+
+.columns-highlight > div > div:last-child {
+  order: 0;
+  border-radius: var(--card-border-radius);
+  overflow: hidden;
+}
+
+.columns-highlight img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--card-border-radius);
+}
+
+.columns-highlight h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+  margin-top: 16px;
+}
+
+.columns-highlight p {
+  font-size: 16px;
+  color: #fff;
+  opacity: 0.9;
+}
+
+.columns-highlight a:any-link {
+  display: inline-block;
+  background-color: #fff;
+  color: var(--accent-color);
+  padding: 10px 24px;
+  border-radius: var(--button-border-radius);
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+  margin-top: 12px;
+  transition: background-color 0.2s ease;
+}
+
+.columns-highlight a:hover {
+  background-color: #f0f0f0;
+  text-decoration: none;
+}
+
+@media (width >= 900px) {
+  .columns-highlight > div {
+    flex-direction: row;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .columns-highlight > div > div {
+    flex: 1;
+    order: unset !important;
+  }
+
+  .columns-highlight h2 {
+    font-size: 40px;
+  }
+}

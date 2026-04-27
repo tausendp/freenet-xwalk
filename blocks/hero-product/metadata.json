@@ -1,0 +1,39 @@
+{
+  "variantName": "hero-product",
+  "baseBlock": "hero",
+  "version": "1.0.0",
+  "created": "2026-04-24T14:20:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://freenet.de",
+    "originPage": "freenet.de homepage",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "product-hero",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "image + heading + subheading + badge + pricing + CTA",
+    "buttonCount": 1,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "product landing pages",
+      "promotional hero sections with device imagery",
+      "pages featuring product pricing"
+    ],
+    "notSuitableFor": [
+      "text-only hero sections",
+      "blog article headers",
+      "minimal landing pages"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-04-24T14:20:00.000Z"
+  }
+}

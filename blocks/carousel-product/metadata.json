@@ -1,0 +1,39 @@
+{
+  "variantName": "carousel-product",
+  "baseBlock": "carousel",
+  "version": "1.0.0",
+  "created": "2026-04-24T14:20:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://freenet.de",
+    "originPage": "freenet.de homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "product-showcase",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "device image + name + pricing + CTA per slide",
+    "buttonCount": 1,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "device or product showcase sliders",
+      "product comparison carousels",
+      "featured product rotators"
+    ],
+    "notSuitableFor": [
+      "image-only galleries",
+      "testimonial sliders",
+      "text-heavy content carousels"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-04-24T14:20:00.000Z"
+  }
+}

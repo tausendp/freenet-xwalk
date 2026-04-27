@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "projectType": "xwalk"
+  },
+  "templates": [
+    {
+      "name": "homepage",
+      "urls": [
+        "https://freenet.de"
+      ],
+      "description": "freenet.de homepage - main landing page with news, services, and promotional content",
+      "blocks": [
+        {
+          "name": "hero-product",
+          "instances": [
+            "section.js-startseite-nk-buhne-basic ecom-stage-basic"
+          ]
+        },
+        {
+          "name": "cards-pricing",
+          "instances": [
+            "section.js-startseite-nk-sim-only-teaser ecom-teaser-slider"
+          ]
+        },
+        {
+          "name": "carousel-product",
+          "instances": [
+            "section.js-startseite-nk-bundle-teaser ecom-teaser-slider"
+          ]
+        },
+        {
+          "name": "hero-promo",
+          "instances": [
+            "section.js-startseite-nk-generisch-waipu-tv ecom-info-box"
+          ]
+        },
+        {
+          "name": "cards-icon",
+          "instances": [
+            "section.js-startseite-nk-bedarfskomponente ecom-requirement"
+          ]
+        },
+        {
+          "name": "columns-highlight",
+          "instances": [
+            "section.js-startseite-nk-shopfinder ecom-category"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "name": "Hero Stage",
+          "selector": "section.js-startseite-nk-buhne-basic",
+          "style": null,
+          "blocks": [
+            "hero-product"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-2",
+          "name": "Tariff Selection",
+          "selector": "section.js-startseite-nk-sim-only-teaser",
+          "style": null,
+          "blocks": [
+            "cards-pricing"
+          ],
+          "defaultContent": [
+            "section.js-startseite-nk-sim-only-teaser .ecom-fnm-text-center"
+          ]
+        },
+        {
+          "id": "section-3",
+          "name": "Devices with Tariff",
+          "selector": "section.js-startseite-nk-bundle-teaser",
+          "style": null,
+          "blocks": [
+            "carousel-product"
+          ],
+          "defaultContent": [
+            "section.js-startseite-nk-bundle-teaser .ecom-fnm-text-center"
+          ]
+        },
+        {
+          "id": "section-4",
+          "name": "TV Streaming Promo",
+          "selector": "section.js-startseite-nk-generisch-waipu-tv",
+          "style": "dark",
+          "blocks": [
+            "hero-promo"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-5",
+          "name": "Search / Needs Component",
+          "selector": "section.js-startseite-nk-bedarfskomponente",
+          "style": null,
+          "blocks": [
+            "cards-icon"
+          ],
+          "defaultContent": [
+            "section.js-startseite-nk-bedarfskomponente .ecom-fnm-text-center"
+          ]
+        },
+        {
+          "id": "section-6",
+          "name": "Shop Finder",
+          "selector": "section.js-startseite-nk-shopfinder",
+          "style": "accent",
+          "blocks": [
+            "columns-highlight"
+          ],
+          "defaultContent": []
+        }
+      ]
+    }
+  ]
+}

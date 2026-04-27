@@ -1,0 +1,39 @@
+{
+  "variantName": "columns-highlight",
+  "baseBlock": "columns",
+  "version": "1.0.0",
+  "created": "2026-04-24T14:20:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://freenet.de",
+    "originPage": "freenet.de homepage",
+    "blockPosition": "bottom"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "accent",
+    "density": "spacious",
+    "purpose": "highlight-cta",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "heading + paragraph + CTA | image",
+    "buttonCount": 1,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "accent/highlighted sections with text and image",
+      "store finder or location sections",
+      "call-to-action sections with imagery"
+    ],
+    "notSuitableFor": [
+      "plain text-only side-by-side layouts",
+      "multi-row column content",
+      "data comparison layouts"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/content/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-04-24T14:20:00.000Z"
+  }
+}
